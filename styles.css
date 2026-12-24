@@ -1,0 +1,33 @@
+.card {
+    display: inline-block;
+    width: 300px;
+    height: fit-content;
+}
+
+img {
+    width: 100px;
+    height: 100px;
+}
+a{
+   
+    text-align: center;
+    color: black;
+    margin-right: 100px;
+}
+p{
+   
+    margin-left: 100px;
+     color: gray;
+}
+.card-row{
+    display:inline-block;
+    margin-top: 0 px;
+
+}
+
+.hidden{
+    display: none;
+}
+.location{
+   margin-left: 408px;
+}
